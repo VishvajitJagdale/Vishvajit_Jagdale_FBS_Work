@@ -23,6 +23,9 @@ class Student:
   def display(self):
     print(f"SID={self.sid} Name={self.name} Marks={self.marks}")
 
+  def __str__(self):
+    return f"SId={self.sid} Name={self.name} Marks={self.marks}"
+
 
 s1=Student(1,"Vishvajit",88)
 s2=Student(2,"sahil",79)
@@ -39,8 +42,8 @@ for i in range(1,size):
     if (li[j].getmarks() >li[j+1].getmarks()):
       li[j],li[j+1]=li[j+1],li[j]
 
-for student in li:
-  student.display()
+# for student in li:
+#   student.display()
 
 
 f=open("studet.py","wb+")
@@ -50,7 +53,7 @@ f.seek(0)
 
 for i in li:
   d=pickle.load(f)
-  print(d)
+  print(str(d))
 
 
 
