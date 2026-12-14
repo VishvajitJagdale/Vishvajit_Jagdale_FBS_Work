@@ -46,7 +46,7 @@ for i in range(1,size):
 #   student.display()
 
 
-f=open("studet.py","wb+")
+f=open("studet.dbt","wb+")
 for i in li:
   pickle.dump(i,f)
 f.seek(0)
