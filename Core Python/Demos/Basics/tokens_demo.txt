@@ -1,0 +1,9 @@
+#literals
+'FirstBit Solutions'
+10
+[10,20,30]
+
+
+#Identifier: Unique names of variable, function, class
+institute = 'FirstBit Solutions'
+num =10
